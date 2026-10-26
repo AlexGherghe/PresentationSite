@@ -678,8 +678,7 @@ function build() {
         .replace('{{filter}}', () => filterHtml)
         .replace('{{posts}}', () => homePostCards)
         .replace('{{limit}}', HOME_POST_LIMIT)
-        .replace(/\{\{post_count\}\}/g, posts.length)
-        .replace('{{since}}', posts.length ? shortDate(posts[posts.length - 1].dateIso).replace(/ \d+,/, '') : '');
+        .replace(/\{\{post_count\}\}/g, posts.length);
     const homePage = wrapInBase(homeContent, {
         title: homeTitle,
         description: homeDesc,
